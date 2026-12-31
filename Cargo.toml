@@ -13,7 +13,7 @@ repository  = "https://github.com/faukah/caesar"
 axum               = { version = "0.8.9", default-features = false, features = [ "http1", "tokio" ] }
 blake3             = "1.8.7"
 humantime          = "2.4.0"
-quick-xml          = "0.42.0"
+quick-xml          = "0.43.0"
 serde              = { version = "1.0.229", features = [ "derive" ] }
 tokio              = { version = "1.53.2", features = [ "rt", "net", "macros", "signal" ] }
 toml               = "1.1.7"
